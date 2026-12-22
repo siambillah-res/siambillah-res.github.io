@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Siam Billah</title>
+<meta name="claude:search" content="Personal website and portfolio of Siam Billah, a mechatronics engineer working on microgrid control and cyber-resilient energy systems. Visitors can read a short profile, filter and search the list of publications, and copy contact details. Black and red editorial look with a light paper version and a black-and-white portrait. Also a researcher homepage, academic profile or online CV.">
+<meta name="description" content="Siam Billah is a mechatronics engineer in Bangladesh working on microgrid control, cyber-resilient energy systems and learning-based control.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Dark is the default. data-theme comes from the host page, data-mode from the visitor's own toggle, which wins. */
+:root{color-scheme:dark;--bg:#0d0d0c;--bg2:#171614;--ink:#f1ece3;--body:#c2bbaf;--mute:#968f83;--line:#2c2a27;--red:#ea5046;--block:#d63f38}
+:root[data-theme=light]:not([data-mode=dark]),:root[data-mode=light]{color-scheme:light;--bg:#f3efe8;--bg2:#e9e4da;--ink:#141311;--body:#3f3b35;--mute:#6d675d;--line:#d3ccbf;--red:#bd2d25}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--body);font:400 16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--ink);line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,3.4vw,42px)}h3{font-size:25px}
+p{margin:0;max-width:66ch;text-wrap:pretty}a{color:inherit}b{font-weight:600;color:var(--ink)}
+ul{list-style:none;margin:0;padding:0}
+.in{width:min(1240px,100%);margin:auto;padding-inline:clamp(18px,4vw,44px)}
+section{border-top:1px solid var(--line);padding-block:clamp(52px,7vw,96px)}
+.sec{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:28px 44px}
+.sec>h2::after{content:"";display:block;width:44px;height:3px;background:var(--red);margin-top:18px}
+.lk{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px;text-decoration-thickness:1px}
+.lk:hover{color:var(--red)}
+.btn{font:500 15px/1 Inter,system-ui,sans-serif;min-height:48px;padding:0 22px;border:1px solid var(--ink);background:none;color:var(--ink);display:inline-flex;align-items:center;gap:10px;text-decoration:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn.on,.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.on:hover{background:var(--block);border-color:var(--block);color:#fff}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:820px){.sec{grid-template-columns:minmax(0,1fr);gap:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try{const m=localStorage.getItem('mode');if(m)document.documentElement.dataset.mode=m}catch{}</script>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;gap:8px 28px;min-height:68px}
+header .serif{font-size:27px;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-size:15px;padding:10px 0;white-space:nowrap}nav a:hover{color:var(--red)}
+#mode{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;flex:none}
+#mode:hover{border-color:var(--red)}
+@media(max-width:820px){header .in{flex-wrap:wrap;padding-top:10px}nav{order:3;width:100%;overflow-x:auto;gap:22px;scrollbar-width:none}nav a{font-size:14px;flex:none}html{scroll-padding-top:120px}}
+</style>
+<header><div class="in">
+  <a class="serif" href="#top">Siam Billah</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#research">Research</a><a href="#papers">Publications</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  <button id="mode" aria-label="Switch between dark and light"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 1.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"/></svg></button>
+</div></header>
+
+<main id="top">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:min(660px,calc(100vh - 69px))}
+.hero>div{padding:clamp(36px,5vw,72px) clamp(24px,5vw,72px) clamp(36px,5vw,72px) max(clamp(18px,4vw,44px),calc((100vw - 1240px)/2 + 44px));display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero h1{font-size:clamp(60px,9.4vw,136px);line-height:.9;letter-spacing:-.025em}
+.hero .lead{font-size:clamp(18px,1.7vw,21px);line-height:1.55;max-width:34em}
+.hero .role{color:var(--red);font-weight:600;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.hero figure{margin:0;background:var(--bg2);position:relative;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
+.hero figure::after{content:"";position:absolute;left:0;bottom:0;width:38%;height:8px;background:var(--block)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.nums div{padding:26px 20px 28px 26px;border-left:1px solid var(--line)}.nums div:first-child{border:0;padding-left:0}
+.nums .serif{font-size:clamp(40px,4.4vw,58px);line-height:1;display:block;margin-bottom:8px}
+.nums span{font-size:14px;color:var(--mute);line-height:1.4;display:block}
+@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1;height:min(400px,96vw)}.hero img{object-position:50% 14%}
+.nums{grid-template-columns:1fr 1fr}.nums div{padding:20px 14px}.nums div:nth-child(odd){border-left:0;padding-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<div class="hero">
+  <div>
+    <span class="role">Mechatronics engineer, Bangladesh</span>
+    <h1>Siam Billah</h1>
+    <p class="lead">I design controllers that keep small power grids stable under changing loads, limited data and cyberattack.</p>
+    <div class="acts"><a class="btn on" href="#papers">View publications</a><a class="btn" href="#contact">Contact</a></div>
+  </div>
+  <figure><img src="portrait.jpg" alt="Black-and-white portrait of Siam Billah"></figure>
+</div>
+<div class="nums-wrap" style="border-top:0"><div class="in"><div class="nums" style="border-top:0">
+  <div><b class="serif">8</b><span>journal articles, published or in press</span></div>
+  <div><b class="serif">3</b><span>conference papers</span></div>
+  <div><b class="serif">7</b><span>manuscripts under review or revision</span></div>
+  <div><b class="serif">4</b><span>journals served as reviewer</span></div>
+</div></div></div>
+
+<section id="about"><div class="in sec">
+  <h2>About</h2>
+  <div><p class="serif" style="font-size:clamp(26px,2.8vw,34px);line-height:1.2;max-width:26em">Control engineering for energy systems that must stay reliable under uncertainty and cyberattack.</p>
+    <div style="margin-top:26px">
+      <p>I studied <b>Mechatronics Engineering at RUET</b>, graduating in 2026 with a CGPA of 3.87 out of 4.00 and the department’s Academic Excellence Award. My research focuses on control systems and the cyber-secure control of power systems.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.themes li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) auto;gap:8px 32px;padding:26px 0;border-top:1px solid var(--line);align-items:baseline}
+.themes li:last-child{border-bottom:1px solid var(--line)}.themes h3{font-size:28px}
+.themes button{font:500 15px Inter,sans-serif;background:none;border:0;padding:12px 0;min-height:44px;white-space:nowrap;cursor:pointer}
+@media(max-width:900px){.themes li{grid-template-columns:minmax(0,1fr)}.themes button{justify-self:start}}
+</style>
+<section id="research"><div class="in sec">
+  <h2>Research interests</h2>
+  <div>
+  <ul class="themes" id="themes"></ul></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 10px}
+.tools button{font:500 14px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--body);cursor:pointer}
+.tools button:hover{border-color:var(--ink)}.tools button[aria-pressed=true]{background:var(--block);border-color:var(--block);color:#fff}
+#q{font:400 16px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px}
+#q::placeholder{color:var(--mute)}#count{font-size:14px;color:var(--mute);margin-bottom:14px}
+.pub{display:grid;grid-template-columns:64px minmax(0,1fr) 128px;gap:4px 24px;padding:24px 0;border-top:1px solid var(--line)}
+.pub[hidden]{display:none}.pub>span{font-size:14px;color:var(--mute);padding-top:5px}.pub>span:last-child{text-align:right}
+.pub .ok{color:var(--red);font-weight:500}
+.pub h3{line-height:1.18;text-wrap:pretty}.pub h3 a{text-decoration:none}.pub h3 a:hover{color:var(--red)}
+.pub p{font-size:15px;margin-top:8px;max-width:76ch}.pub i{color:var(--ink)}
+@media(max-width:700px){.pub{grid-template-columns:1fr auto}.pub>div{grid-column:1/-1;grid-row:2}.pub h3{font-size:23px}}
+</style>
+<section id="papers"><div class="in">
+  <h2>Publications</h2>
+  <div class="tools" id="tools"><input id="q" type="search" placeholder="Search title, author or journal" aria-label="Search papers"></div>
+  <p id="count" aria-live="polite"></p>
+  <div id="pubs"></div>
+</div></section>
+
+<style>
+.time li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 28px;padding:24px 0;border-top:1px solid var(--line)}
+.time li>span{font-size:14px;color:var(--mute);padding-top:5px}.time p{margin-top:6px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 44px}
+.cols h3{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px}.cols li{padding:6px 0;line-height:1.5}.cols small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.time li,.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="education"><div class="in sec">
+  <h2>Education</h2>
+  <div>
+  <ul class="time">
+    <li><span>2026</span><div><h3>B.Sc. in Mechatronics Engineering</h3><p>Rajshahi University of Engineering &amp; Technology. CGPA 3.87 / 4.00. Academic Excellence Award from the department.</p></div></li>
+    <li><span>2020</span><div><h3>Higher Secondary Certificate, Science</h3><p>Notre Dame College, Dhaka. GPA 5.00 / 5.00.</p></div></li>
+  </ul></div>
+</div></section>
+
+<section id="experience"><div class="in sec">
+  <h2>Experience</h2>
+  <div>
+  <ul class="time">
+    <li><span>2025 to 2026</span><div><h3>Undergraduate thesis researcher, RUET</h3><p>Developed a dynamic neural-network distributed predictive controller for isolated DC microgrids in MATLAB/Simulink, focused on adaptive voltage regulation under varying and unseen operating conditions.</p></div></li>
+    <li><span>March to May 2024</span><div><h3>Industrial trainee, GPH Ispat</h3><p>Chattogram. Studied the steel manufacturing process and analysed the power distribution network supporting large-scale production.</p></div></li>
+  </ul></div>
+</div></section>
+
+<section><div class="in cols">
+  <div><h3>Research collaborators</h3><ul>
+    <li><a class="lk" href="https://profiles.uts.edu.au/Li.Li">Li Li</a><small>University of Technology Sydney</small></li>
+    <li><a class="lk" href="https://innocent-kamwa.fsg.ulaval.ca/en">Innocent Kamwa</a><small>Université Laval, IEEE Fellow</small></li>
+    <li><a class="lk" href="http://qufaculty.qu.edu.qa/smmuyeen/">S. M. Muyeen</a><small>Qatar University, IEEE Fellow</small></li>
+    <li><a class="lk" href="https://www.unsw.edu.au/staff/branislav-hredzak">Branislav Hredzak</a><small>UNSW Sydney</small></li>
+    <li><a class="lk" href="https://profiles.uts.edu.au/Jahangir.Hossain">M. J. Hossain</a><small>University of Technology Sydney</small></li>
+    <li><a class="lk" href="https://www.qut.edu.au/about/our-people/academic-profiles/sajal.das">Sajal K. Das</a><small>Queensland University of Technology</small></li>
+    <li><a class="lk" href="https://researchers.adelaide.edu.au/profile/bing.yan">Bing Yan</a><small>University of Adelaide</small></li>
+  </ul></div>
+  <div><h3>Peer review</h3><ul>
+    <li>IEEE Transactions on Industrial Informatics<small>IEEE</small></li>
+    <li>Sustainable Energy, Grids and Networks<small>Elsevier</small></li>
+    <li>International Journal of Electrical Power &amp; Energy Systems<small>Elsevier</small></li>
+    <li>Energy Conversion and Management: X<small>Elsevier</small></li>
+  </ul></div>
+  <div><h3>Technical skills</h3><ul>
+    <li>MATLAB, Simulink, PSpice, PLC<small>Simulation and modelling</small></li>
+    <li>Python, C, C++<small>Programming</small></li>
+    <li>SolidWorks, AutoCAD<small>Design</small></li>
+  </ul></div>
+</div></section>
+
+<style>
+#contact{background:var(--block);border:0;color:#fff}#contact h2{color:#fff;font-size:clamp(34px,4.6vw,58px);line-height:1.05;max-width:18em}
+#contact .mail{font-size:clamp(18px,2.4vw,24px);font-weight:500;margin-top:28px;overflow-wrap:anywhere}
+#contact .btn{border-color:#fff;color:#fff}#contact .btn:hover,#contact .btn.on{background:#fff;color:#141311;border-color:#fff}#contact :focus-visible{outline-color:#fff}
+footer{padding:26px 0;font-size:14px;color:var(--mute)}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section id="contact"><div class="in">
+  <h2>Open to research collaboration and professional enquiries.</h2>
+  <p class="mail"><a href="mailto:siam.billah.res@gmail.com">siam.billah.res@gmail.com</a></p>
+  <div class="acts" style="margin-top:24px"><button class="btn on" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/siam-billah-res">LinkedIn</a><a class="btn" href="https://scholar.google.com/citations?user=CU-pu08AAAAJ&amp;hl=en">Google Scholar</a><a class="btn" href="https://orcid.org/0009-0008-7151-5729">ORCID</a></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 Siam Billah</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+
+/* ---------- Content: edit papers here ----------
+   k: kind (pub | conf | rev), t: themes (grid, cyber, data, robot) */
+const THEMES=[
+ ['grid','Microgrid control','Distributed and learning-based control for stable, reliable microgrids.'],
+ ['cyber','Cyber-resilient energy','Detection and mitigation of cyberattacks in networked power systems.'],
+ ['data','Grid-interactive data centers','Cooling-load forecasting and demand response for energy-efficient, grid-interactive data centers.'],
+ ['robot','Intelligent automation','Mechatronics, robotics and autonomous systems.']];
+const PAPERS=[
+ ['2026','pub','grid','In press','A dynamic neural network-based distributed predictive control for adaptive operation of isolated DC microgrids','S. Billah, I. H. Sohag, S. K. Sarker, H. Shafei, L. Li, B. Hredzak, S. M. Muyeen','IEEE Transactions on Energy Conversion',''],
+ ['2027','pub','cyber','Published','Adaptive cyber-resilient frequency regulation in isolated interconnected microgrids under false data injection attacks using empirical distribution-based statistical analysis','S. Tasnim, S. Billah, S. L. Rahman, M. H. Shihab, S. K. Sarker, L. Li, I. Kamwa','Electric Power Systems Research, vol. 265','10.1016/j.epsr.2026.114085'],
+ ['2027','pub','data','Published','Grid-interactive data centers for sustainable and resilient energy systems: Evolution, trends, and future directions','M. H. Shihab, K. K. Oyshe, S. M. Aiyan, S. L. Rahman, S. Billah, S. K. Sarker, H. Shafei, L. Li','Applied Energy, vol. 427','10.1016/j.apenergy.2026.128842'],
+ ['2027','pub','data','Published','Multi-horizon cooling-load forecasting toward energy-efficient grid-interactive data centers: A thermal-structure-prior dynamic variable graph learning framework','M. H. Shihab, K. K. Oyshe, S. K. Sarker, S. Billah, L. Li, S. K. Das, M. J. Hossain','Energy and Buildings, vol. 374','10.1016/j.enbuild.2026.118441'],
+ ['2027','pub','cyber','Published','Enhancing cyber-resilient frequency control of isolated microgrids under composite noise: A collaborative learning-based distributed framework','M. O. Rashid, T. Sultana, M. O. Islam, S. Billah, S. K. Sarker','Next Energy, vol. 14','10.1016/j.nxener.2026.101200'],
+ ['2026','pub','cyber','Published','A data-driven distributed cyber-resilient framework for enhancing frequency control in isolated multi-microgrid systems','Md. Firoj Ali, S. Billah, S. K. Sarker, S. K. Das, B. Hredzak, B. Yan, L. Li','Sustainable Energy, Grids and Networks','10.1016/j.segan.2026.102477'],
+ ['2026','pub','cyber','Published','A Bayesian learning-based distributed security framework for cyber-resilient frequency restoration in isolated microgrids','S. Tasnim, M. Das, S. Billah, S. K. Sarker, S. M. Muyeen, I. Kamwa','International Journal of Electrical Power & Energy Systems, vol. 181','10.1016/j.ijepes.2026.112090'],
+ ['2026','pub','grid','Published','Domain-guided intelligent distributed control for enhancing frequency resilience in multi-microgrids under limited and noisy data','M. O. Rashid, M. O. Islam, S. Billah, S. Tasnim, S. K. Sarker','Energy Conversion and Management: X','10.1016/j.ecmx.2026.101896'],
+ ['2026','conf','grid','Conference','A deep reinforcement learning based online voltage control of islanded microgrid under various load conditions','S. M. Aiyan, N. H. Nibir, M. H. Shihab, M. R. I. Prottoy, S. Billah, S. K. Sarker','IEEE QPAIN 2026, pp. 1–6',''],
+ ['2026','conf','grid','Accepted','Decentralized Multi-Agent Reinforcement Learning for Online ADRC Tuning in a Renewable-Integrated Shipboard Microgrid','M. R. I. Prottoy, M. N. J. Asamony, M. H. Shihab, S. Billah, M. M. Ahmed, S. K. Sarker','iCONEECT 2026',''],
+ ['2026','conf','cyber','Presented','A Decentralized LSTM-based Detection and Mitigation Framework for FDI Attacks in Isolated Microgrids','M. Das, S. Tasnim, E. Chowdhury, S. Billah, S. K. Sarker','iCONEECT 2026',''],
+ ['2026','rev','cyber','Under revision','Recursive Learning-Based Adaptive Cyber-Resilient Frequency Control of Interconnected Microgrids Under DoS and FDI Attacks','S. L. Rahman, S. Billah, S. K. Sarker, L. Li, B. Yan, B. Hredzak, M. J. Hossain','IEEE Transactions on Industrial Informatics',''],
+ ['2026','rev','cyber','Under review','Physics-Informed Explainable Learning for Cyberattack Detection and Mitigation in DC Microgrids','S. Billah, S. K. Sarker, L. Li, B. Hredzak, M. J. Hossain, I. Kamwa','IEEE Transactions on Industry Applications',''],
+ ['2026','rev','robot','Under review','A hierarchical price-and-veto framework for culture-aware autonomous navigation of service robots in crowded hospitals: Benchmarking and experimental validation','M. A. Basar Roky, M. M. Rahman, M. A. Sardar, S. Billah, S. K. Sarker, B. Yan, S. K. Das','IEEE Transactions on Automation Science and Engineering',''],
+ ['2026','rev','cyber data','Under review','Cyber-Resilient Cooling-Load Forecasting for Demand-Response Scheduling in Data Centers via Telemetry Recovery','M. H. Shihab, S. L. Rahman, S. Billah, S. K. Sarker, I. Kamwa, M. J. Hossain','Applied Energy',''],
+ ['2026','rev','grid','Under review','Online Learning-Based Self-Adaptive Voltage Control Framework for Islanded Microgrids Under Varying Load Conditions','S. M. Aiyan, S. L. Rahman, M. H. Shihab, M. R. I. Prottoy, S. Billah, S. K. Sarker','International Transactions on Electrical Energy Systems',''],
+ ['2026','rev','grid','Under review','Distributed Reinforcement Learning-Based Adaptive Frequency Control for Multi-Area Shipboard Microgrids Under Operational Variations','M. H. Shihab, S. Billah, M. R. I. Prottoy, S. L. Rahman, S. M. Aiyan, S. K. Sarker','IET Smart Grid',''],
+ ['2026','rev','grid','Under review','Sequential Learning-Based Dynamic Predictive Control for Enhanced Transient Frequency Stability of Renewable Microgrids Under Delays and Diverse Scenarios','S. L. Rahman, S. M. Aiyan, M. H. Shihab, S. Billah, S. H. Abhi, S. K. Sarker','Journal of Engineering Research','']
+];
+
+/* ---------- Theme toggle ---------- */
+$('mode').onclick=()=>{const now=root.dataset.mode||(root.dataset.theme==='light'?'light':'dark'),m=now==='light'?'dark':'light';root.dataset.mode=m;try{localStorage.setItem('mode',m)}catch{}};
+
+/* ---------- Papers ---------- */
+const has=(p,f)=>f==='all'||p[1]===f||p[2].split(' ').includes(f);
+$('themes').innerHTML=THEMES.map(([k,n,d])=>`<li><h3>${n}</h3><p>${d}</p><button class="lk" data-f="${k}">${(c=>c+(c>1?' papers':' paper'))(PAPERS.filter(p=>has(p,k)).length)}</button></li>`).join('');
+$('pubs').innerHTML=PAPERS.map(p=>`<article class="pub"><span>${p[0]}</span><div><h3>${p[7]?`<a href="https://doi.org/${p[7]}">${p[4]}</a>`:p[4]}</h3><p>${p[5].replace('S. Billah','<b>S. Billah</b>')}</p><p><i>${p[6].replace('&','&amp;')}</i>${p[7]?` · <a class="lk" href="https://doi.org/${p[7]}">Read the paper</a>`:''}</p></div><span class="${p[1]==='rev'?'':'ok'}">${p[3]}</span></article>`).join('');
+const FILTERS=[['all','All'],['pub','Journal articles'],['conf','Conference'],['rev','Under review'],...THEMES.map(t=>[t[0],t[1]])];
+$('q').insertAdjacentHTML('beforebegin',FILTERS.map(f=>`<button data-f="${f[0]}">${f[1]}</button>`).join(''));
+const rows=[...$('pubs').children];let cur='all';
+const filter=()=>{const q=$('q').value.trim().toLowerCase();let n=0;
+  rows.forEach((r,i)=>{const p=PAPERS[i],s=has(p,cur)&&(p[4]+p[5]+p[6]).toLowerCase().includes(q);r.hidden=!s;n+=s});
+  $('tools').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===cur));
+  $('count').textContent=n?`Showing ${n} of ${PAPERS.length}`:'No papers match. Try a shorter word or choose All.'};
+$('tools').onclick=e=>{if(e.target.dataset.f){cur=e.target.dataset.f;filter()}};
+$('themes').onclick=e=>{if(e.target.dataset.f){cur=e.target.dataset.f;$('q').value='';filter();$('papers').scrollIntoView()}};
+$('q').oninput=filter;filter();
+
+/* ---------- Copy email ---------- */
+$('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('siam.billah.res@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address above'}setTimeout(()=>b.textContent='Copy email',2000)};
+
+}
+</script>
+</body>
+</html>
